@@ -9,8 +9,12 @@
 - [ ] Consider supporting `kernel-install(8)`
   * ~~What to do with the default `90-loaderentry.install`?~~ Fixed in newer systemd (exit code 77)
   * Use `/etc/kernel/cmdline` in this mode
+  * The hook part can be moved to [pacman-kernel-install-git](https://aur.archlinux.org/packages/pacman-kernel-install-git/) or similar
+  * What to do with image rebuild on microcode update?
 - [ ] Move `/etc/default/sbupdate` to `/etc/sbupdate.conf`?
+- [ ] Move default key directory to `/etc`
 - [ ] Generalize initrd prepend mechanism
 - [ ] Recognize `DB.key` and `db.key` automatically using `extglob`. Consider removing `KEYFILE` and `CRTFILE` options for less clutter.
 - [ ] Add tests (how?)
+  - QEMU + OVMF
 - [x] Add continuous integration
