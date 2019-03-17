@@ -6,6 +6,7 @@
 - [ ] Avoid creating backup if the new image is the same as the current one
 - [x] Support multiple initramfs per kernel?
   - Needs improvements
+  - Review initrd list vs sourcing mkinitcpio presets
 - [ ] Consider supporting `kernel-install(8)`
   * ~~What to do with the default `90-loaderentry.install`?~~ Fixed in newer systemd (exit code 77)
   * Use `/etc/kernel/cmdline` in this mode
