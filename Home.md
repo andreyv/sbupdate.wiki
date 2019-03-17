@@ -18,4 +18,4 @@
 - [ ] Add tests (how?)
   - QEMU + OVMF
 - [x] Add continuous integration
-- [ ] Warn if running from hook and an unsigned extra file is found
+- [x] Warn if running from hook and an unsigned extra file is found
