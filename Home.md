@@ -13,7 +13,7 @@
   * What to do with image rebuild on microcode update?
 - [ ] Move `/etc/default/sbupdate` to `/etc/sbupdate.conf`?
 - [ ] Move default key directory to `/etc`
-- [ ] Generalize initrd prepend mechanism
+- [x] Generalize initrd prepend mechanism
 - [x] Recognize `DB.key` and `db.key` automatically using `extglob`. Consider removing `KEYFILE` and `CRTFILE` options for less clutter.
 - [ ] Add tests (how?)
   - QEMU + OVMF
