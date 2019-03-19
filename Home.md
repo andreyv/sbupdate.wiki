@@ -13,7 +13,7 @@
   * The hook part can be moved to [pacman-kernel-install-git](https://aur.archlinux.org/packages/pacman-kernel-install-git/) or similar
   * What to do with image rebuild on microcode update?
 - [x] Move `/etc/default/sbupdate` to `/etc/sbupdate.conf`?
-- [ ] Move default key directory to `/etc`
+- [x] Move default key directory to `/etc`
 - [x] Generalize initrd prepend mechanism
 - [x] Recognize `DB.key` and `db.key` automatically using `extglob`. Consider removing `KEYFILE` and `CRTFILE` options for less clutter.
 - [ ] Add tests (how?)
