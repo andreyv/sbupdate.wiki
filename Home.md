@@ -4,7 +4,7 @@
 - [x] Consider using pipes instead of temporary files
 - [x] Use `getopts` for argument parsing
 - [ ] ~~Avoid creating backup if the new image is the same as the current one~~
-  - PE signature differs every time, trivial comparison does not work
+  - PE signature differs every time, trivial comparison with `cmp` does not work
 - [x] Support multiple initramfs per kernel?
   - Review initrd list vs sourcing mkinitcpio presets
 - [ ] Consider supporting `kernel-install(8)`
