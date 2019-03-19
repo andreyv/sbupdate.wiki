@@ -20,3 +20,4 @@
   - QEMU + OVMF
 - [x] Add continuous integration
 - [x] Warn if running from hook and an unsigned extra file is found
+- [ ] Investigate TPM to store the platform key securely
