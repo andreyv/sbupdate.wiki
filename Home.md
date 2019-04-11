@@ -6,7 +6,7 @@
 - [ ] ~~Avoid creating backup if the new image is the same as the current one~~
   - PE signature differs every time, trivial comparison with `cmp` does not work
 - [x] Support multiple initramfs per kernel?
-  - Review initrd list vs sourcing mkinitcpio presets
+  - [ ] Review initrd list vs sourcing mkinitcpio presets
 - [ ] Consider supporting `kernel-install(8)`
   * ~~What to do with the default `90-loaderentry.install`?~~ Fixed in newer systemd (exit code 77)
   * Use `/etc/kernel/cmdline` in this mode
