@@ -22,4 +22,4 @@
 - [x] Warn if running from hook and an unsigned extra file is found
 - [ ] Investigate TPM to store the platform key securely
   - https://github.com/tpm2-software/tpm2-tss-engine
-- [ ] Use GitHub Actions
+- [x] Use GitHub Actions
