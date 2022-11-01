@@ -23,3 +23,4 @@
 - [ ] Investigate TPM to store the platform key securely
   - https://github.com/tpm2-software/tpm2-tss-engine
 - [x] Use GitHub Actions
+- [ ] `systemd-measure` support
