@@ -24,3 +24,4 @@
   - https://github.com/tpm2-software/tpm2-tss-engine
 - [x] Use GitHub Actions
 - [ ] `systemd-measure` support
+- [ ] [systemd/systemd@6e50cf3](https://github.com/systemd/systemd/commit/6e50cf38a6196af0d46b274c29125b6e58d310bb)
